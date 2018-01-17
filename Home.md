@@ -105,7 +105,12 @@ tmux a -t sessionName | aattach to a session eg.  **tmux attach -t 0**
 # Changing NERDTree bar width
 To view current value of size => **:let g:NERDTreeWinSize**<br/>
 To set the window size to some other value => **:let g:NERDTreeWinSize=20**<br/>
-To make this change permanent, put this line in your vimrc file=> **let g:NERDTreeWinSize=20**
+To make this change permanent, put this line in your vimrc file=> **let g:NERDTreeWinSize=20** <br/>
+To move between widndows us => **Ctrl - w w ** <br/>
+To move widndows left => **Ctrl - w h ** <br/>
+To move widndows right => **Ctrl - w l ** <br/>
+To move widndows up => **Ctrl - w k ** <br/>
+To move widndows down => **Ctrl - w j ** <br/>
 
 # TIPS
 * **PYTHON code pasting** - Automatic indenting kicked in. The easiest way to disable it is: :set paste
